@@ -64,4 +64,4 @@ Some of the best ideas for useful software begin with a very simple observation:
 - LinkedIn: [linkedin.com/in/amardutta](https://www.linkedin.com/in/amardutta/)
 - GitHub: [github.com/amardutta](https://github.com/amardutta)
 
-*Building practical tools for publishing, one problem at a time.*
+
